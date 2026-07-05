@@ -1,0 +1,87 @@
+# macOS
+.DS_Store
+*.pem
+
+# OSX specific
+.AppleDouble
+.LSOverride
+
+# Xcode / iOS
+.expo/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace
+
+# Android / Gradle / IntelliJ
+build/
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+.cxx/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# BUCK
+buck-out/
+.buckd/
+*.keystore
+!debug.keystore
+
+# Metro Bundler
+.metro-health-check*
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Native builds
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# CocoaPods
+/ios/Pods/
+
+# TypeScript
+*.tsbuildinfo
+
+# VSCode
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Temp files
+.tmp/
+temp/
+
+# Local environment variables
+.env
+.env*.local

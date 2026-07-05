@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Baadi",
+    "slug": "baadi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.anonymous.baadi"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
